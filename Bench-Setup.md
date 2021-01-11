@@ -18,7 +18,7 @@ For general purpose usage recommended to use **Y type obd splitter**, that may h
 3. Using mb multiplexer may require **switch for kl.15**(ignition) at OBDII's pin 1.
 ![](https://user-images.githubusercontent.com/75809563/104162558-80f05f00-53fd-11eb-988f-8d5ddc7f47af.jpg)
 
-4. Optional usage of **can bus terminator** that intended to save your time.
+4. Optional usage of **can bus terminator** (p/n 0025467940) that intended to save your time.
 Not all units terminated with resistor (**120 Ohm**) so it must be statically soldered between hi/low lines.
 Next advantage that you can quickly network more than one unit.
 ![](https://user-images.githubusercontent.com/75809563/104162560-8188f580-53fd-11eb-92bc-953670482eb7.jpg)
