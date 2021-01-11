@@ -50,10 +50,13 @@ CFF = flashware files. CFF is good solution for updating units SW, like we does 
 *  code examples & comparisons 
 *  etc. that might be not last one
 
-*  Advantages
-
 *  Limitations<br>
 Fixing CS in modified Engine ECU flash is part of another tools. <br>
 Fixing CS in modified flash of instrument cluster or EZS looks impossible due lack of tool that able to do that (for today, there must be a way!).<br>
-All this arent CaesarSuite limitations, its just not his part of job.
+All this arent CaesarSuite limitations, its just not his part of job.<br>
 
+*  Advantages<br>
+If youre doing chip tuning, egr, dpf, swirl flaps, NOx, SCR or so, you might have bunch of tools to flash different ecu's by BDM pads or direct OBD, or one expensive. <br>
+But what if your client on another side of Earth, having only J2534 or C3\C4 multiplexer - no way to help(can flash factory CFF only).<br>
+For today editing CFF gaves us ability to modify Engine units SW in way we want, then upload it to ECU withought having special flash tools.<br>
+All we need for it is original or china MB mulitplexer or tested J2534 tool.<br>
