@@ -25,7 +25,7 @@ By Hardware it may be:
 * MCU with internal (emulated) Flash + eeprom  = 2 separate controllers
 * MCU + Flash with internal (emulated) eeprom   = 2 separate controllers
 * standalone MCU.
-
+---------------
 * Software
 
 *  Short guide to CS sectors
