@@ -15,10 +15,18 @@ Another way to sort it out
 
 The ECU uses closed-loop control, a control scheme that monitors outputs of
 a system to control the inputs to a system. Gathering data from dozens of different sensors, the ECU performs millions of
-calculations each second, including looking up values in tables, calculating the
+calculations each second (this why many people call it Calculator), including looking up values in tables, calculating the
 results of long equations to decide on the best spark timing or determining how
 long the fuel injector is open.
 Generally, we are interested in software part, so we will focus on it.
+Siplified hardware sturcture for any onboard unit shold have CPU+FLASH+EEPROM in all their variations. 
+By Hardware it may be:
+* MCU + Flash memory + eeprom  = 3 separate controllers
+* MCU with internal (emulated) Flash + eeprom  = 2 separate controllers
+* MCU + Flash with internal (emulated) eeprom   = 2 separate controllers
+* standalone MCU.
+
+* Software
 
 *  Short guide to CS sectors
 
