@@ -46,10 +46,6 @@ CFF = flashware files. CFF is good solution for updating units SW, like we does 
  Daimler thinked ahead and understood that SW written by people and they can do mistakes aswell, CFF is a panacea to change software without changing hardware. <br>
 СFF doesnt include ALL data like ECU does. Bootloader keeps ECU alive during changing or updating SW with CFF.<br>
 
-*  Practical usage overview using CFF Tools
-*  code examples & comparisons 
-*  etc. that might be not last one
-
 *  Limitations<br>
 Fixing CS in modified Engine ECU flash is part of another tools. <br>
 Fixing CS in modified flash of instrument cluster or EZS looks impossible due lack of tool that able to do that (for today, there must be a way!).<br>
@@ -60,3 +56,7 @@ If youre doing chip tuning, egr, dpf, swirl flaps, NOx, SCR or so, you might hav
 But what if your client on another side of Earth, having only J2534 or C3\C4 multiplexer - no way to help(can flash factory CFF only).<br>
 For today editing CFF gaves us ability to modify Engine units SW in way we want, then upload it to ECU withought having special flash tools.<br>
 All we need for it is original or china MB mulitplexer or tested J2534 tool.<br>
+
+*  Practical usage overview using CFF Tools
+*  code examples & comparisons 
+*  etc. that might be not last one
