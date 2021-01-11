@@ -14,7 +14,7 @@
 ## Knowledge Base
 
 - [CaesarSuite Components](https://github.com/jglim/CaesarSuite/wiki/CaesarSuite-Components)
-- [Control Unit Pinouts](https://github.com/jglim/CaesarSuite/wiki/Pinouts)
+- [Control Unit Pinouts](https://github.com/jglim/CaesarSuite/wiki/Control-Unit-Pinouts)
 - [Protocols](https://github.com/jglim/CaesarSuite/wiki/Protocols)
 - [Standards](https://github.com/jglim/CaesarSuite/wiki/Standards)
 - [Reverse Engineering](https://github.com/jglim/CaesarSuite/wiki/Reverse-Engineering)
