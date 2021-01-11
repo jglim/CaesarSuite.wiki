@@ -12,3 +12,5 @@ For general purpose usage recommended to use **Y type obd splitter**, that may h
 4. Optional usage of **can bus terminator** that intended to save your time.
 Not all units terminated with resistor (**120 Ohm**) so it must be statically soldered between hi/low lines.
 Next advantage that you can quickly network more than one unit.
+
+>>tell me where to store images to be uploaded and ill add them
