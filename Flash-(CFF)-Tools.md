@@ -69,6 +69,8 @@ Block1.<br>
 
 Block4.<br>
 ![](https://live.staticflickr.com/65535/50826605507_cafa485be1_h.jpg)<br>
+Block4 2d view.
+![](https://live.staticflickr.com/65535/50826605572_f69990cb4e_h.jpg)<br>
 EOF = 1FFFFF<br>
 HEXtoDEC 1FFFFF = 2 097 151 bytes = 2 Kb <br>
 Block5.<br>
