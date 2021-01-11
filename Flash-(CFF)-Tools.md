@@ -59,8 +59,20 @@ All we need for it is original or china MB mulitplexer or tested J2534 tool.<br>
 
 *  Practical usage overview using CFF Tools
 *  code examples & comparisons 
-
+As example ill take CR4_NFZ, and one of most popular sw CFF.<br>
+![](https://live.staticflickr.com/65535/50826509321_d518bd3127.jpg)
+Slice cff.<br>
+![](https://live.staticflickr.com/65535/50826509331_0f20247024_m.jpg)
+Then compare original flash to sliced parts from cff. <br>
+Block1.<br>
+![](https://live.staticflickr.com/65535/50826509316_ed17f60f53_h.jpg)
+Block2.<br>
+![](https://live.staticflickr.com/65535/50825761953_20ea9bd510_h.jpg)
+Block4.<br>
+![](https://live.staticflickr.com/65535/50826605507_cafa485be1_h.jpg)
 EOF = 1FFFFF<br>
 HEXtoDEC 1FFFFF = 2 097 151 bytes = 2 Kb <br>
+Block5.<br>
+![](https://live.staticflickr.com/65535/50825761903_46a94c0467_h.jpg)
 Pay attention that 0x404000 is mapped for MCU 0x004000 adress. So we can make conclusion that MCU flash begining mapped internally to ECU by 0x400000 adress.
 *  etc. that might be not last one
