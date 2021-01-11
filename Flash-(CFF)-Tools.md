@@ -11,6 +11,11 @@ Would be updated on AIR , it is difficult to group all the information in the he
 ***
 Another way to sort it out
 *  Basic control unit structure. Should make things clear.
+![](https://live.staticflickr.com/65535/50825127418_34231aa55b_z.jpg)
+The ECU uses closed-loop control, a control scheme that monitors outputs of
+a system to control the inputs to a system. 
+Generally, we are interested in the software part, so we will focus on it.
+
 *  Short guide to CS sectors
 
 *  Practical usage overview using CFF Tools
