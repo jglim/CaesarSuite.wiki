@@ -1,0 +1,5 @@
+- Caesar's supported communications protocols
+- Note about physical connection being only HSCAN (no KWP2000, 5baud/fast init)
+- UDS
+- KW2C3PE
+- Optional notes on variant detection, tester presence, NR, additional info e.g. "constants" like FIN query
