@@ -1,0 +1,4 @@
+ - Guide on using the UDS memory editor
+ - Reminder to unlock
+ - Note about forcing it to work with KW2C3PE
+ - Note about increasing read block resolution (at the expense of IO speed)
