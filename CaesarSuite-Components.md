@@ -1,0 +1,4 @@
+- Brief on Caesar/Diogenes/Trafo/UnlockECU
+- Caesar: guide on referencing the library, warning on changing APIs
+- Trafo: generally unused for now, until Caesar functions no longer change frequently
+- UnlockECU: reference to other repo, brief guide
