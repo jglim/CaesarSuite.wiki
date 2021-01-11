@@ -34,7 +34,17 @@ Part3 Eeprom store long term data - VIN , injector codes , variant codings, etc.
 Different ecu types have its own structure (i wish we can arrange this data one day).<br>
 For Example try to find VIN in Flash of CRD2, its encrypted, and only one way to find it out -change it using embedded functions and compare files.
 ---------------
-*  Short guide to CS sectors
+*  SW and CS sectors
+Flash SW = Bootloader + firmware + calibrations + Checksum (CS).<br>
+In the process of running the firmware, the software applies for the necessary values in the area of calibrations and applies them depending on the instructions. In case of calibrations been modified to improve engine performance withought correction of CS - it would loop bootloader, or may be unpredicted.
+Oftenly CRD2\CRD3 units went bootloader loop after sw update - yes because of incorrect CS \ or wrong CFF been flashed.
+Oooh CFF.... 
+CAESAR Flash File - binary format with flash data. Can contain multiple areas / FlashKeys.
+CFF = flashware files.
+CFF is good solution for updating units SW, like we does with our iPhone or Droid. Daimler thinked ahead and understood that SW written by people and they can do mistakes aswell, CFF is a panacea to change software without changing hardware.
+СFF doesnt include ALL data like ECU does. Bootloader keeps ECU alive during changing or updating SW with CFF.
+
+
 
 *  Practical usage overview using CFF Tools
 *  code examples & comparisons 
