@@ -66,8 +66,7 @@ Slice cff.<br>
 Then compare original flash to sliced parts from cff. <br>
 Block1.<br>
 ![](https://live.staticflickr.com/65535/50826509316_ed17f60f53_h.jpg)<br>
-Block2.<br>
-![](https://live.staticflickr.com/65535/50825761953_20ea9bd510_h.jpg)<br>
+
 Block4.<br>
 ![](https://live.staticflickr.com/65535/50826605507_cafa485be1_h.jpg)<br>
 EOF = 1FFFFF<br>
