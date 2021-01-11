@@ -12,6 +12,7 @@ Prefered to use adjustable power supply.
 
 2. Standart OBDII socket can be used as well.
 For general purpose usage recommended to use **Y type obd splitter**, that may help in reversing, listening to Can bus during some process.
+![Basic Y OBD splitter](https://live.staticflickr.com/65535/50824352722_bfa4c355d3.jpg)
 ![](https://user-images.githubusercontent.com/75809563/104162550-7e8e0500-53fd-11eb-8526-e518c380a9d9.jpg)
 
 3. Using mb multiplexer may require **switch for kl.15**(ignition) at OBDII's pin 1.
@@ -22,3 +23,4 @@ Not all units terminated with resistor (**120 Ohm**) so it must be statically so
 Next advantage that you can quickly network more than one unit.
 ![](https://user-images.githubusercontent.com/75809563/104162560-8188f580-53fd-11eb-92bc-953670482eb7.jpg)
 ![](https://user-images.githubusercontent.com/75809563/104162562-82218c00-53fd-11eb-9602-29d11a01f078.jpg)
+
