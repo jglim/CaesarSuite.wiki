@@ -1,0 +1,2 @@
+ - Capturing traces
+ - Template for asking for help (e.g. client versions, hardware/j2534, connection mode, target device and variant, console log, trace)
