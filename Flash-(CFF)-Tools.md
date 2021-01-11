@@ -73,7 +73,7 @@ Block4 2d view.
 ![](https://live.staticflickr.com/65535/50826605572_f69990cb4e_h.jpg)<br>
 EOF = 1FFFFF<br>
 HEXtoDEC 1FFFFF = 2 097 151 bytes = 2 Kb <br>
-Block5.<br>
+Block5. MCU Flash block <br>
 ![](https://live.staticflickr.com/65535/50825761903_46a94c0467_h.jpg)<br>
 Pay attention that 0x404000 is mapped for MCU 0x004000 adress. So we can make conclusion that MCU flash begining mapped internally to ECU by 0x400000 adress.
 *  etc. that might be not last one
