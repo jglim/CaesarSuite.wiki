@@ -15,7 +15,7 @@ Another way to sort it out
 
 *  Practical usage overview using CFF Tools
 *  code examples & comparisons 
-*  etc. that might me not last one
+*  etc. that might be not last one
 
 *  Advantages
 
