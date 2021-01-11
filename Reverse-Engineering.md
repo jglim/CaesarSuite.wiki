@@ -1,0 +1,3 @@
+ - Working on `c32s.dll`
+ - Notes on functions and their actual capabilities
+ - Structure definitions?
