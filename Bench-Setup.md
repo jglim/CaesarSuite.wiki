@@ -1,0 +1,5 @@
+ - Basic setup guide
+ - Examples, maybe with photos
+ - OBD2 pinout, circle the CANH, CANL, 12V, GND pins
+ - Verifying CAN voltages
+ - General tips, crimping connectors etc
