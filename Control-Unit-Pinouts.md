@@ -1,6 +1,6 @@
 **For almost all Engine ECU's used plug named 2 or F(fahrzeug/body).**
 **Plug named M (Motor) never used for powering up or communication.**
-**Check your connection carefully! **
+**Check your connection carefully!**
 **The consequences of incorrect connection can cause unexpected damage.**
 | ECU NAME     | CAN H | CAN L | K | Power | Ground|
 |  :---: |     :---:      |    :---:      |    :---:      |    :---:      |    :---:      |
