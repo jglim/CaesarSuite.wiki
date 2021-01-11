@@ -59,4 +59,8 @@ All we need for it is original or china MB mulitplexer or tested J2534 tool.<br>
 
 *  Practical usage overview using CFF Tools
 *  code examples & comparisons 
+
+EOF = 1FFFFF<br>
+HEXtoDEC 1FFFFF = 2 097 151 bytes = 2 Kb <br>
+Pay attention that 0x404000 is mapped for MCU 0x004000 adress. So we can make conclusion that MCU flash begining mapped internally to ECU by 0x400000 adress.
 *  etc. that might be not last one
