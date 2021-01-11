@@ -1,4 +1,4 @@
-1. Explain limitations first (current naive implementation, no compression or encryption)
+1. Explain limitations first (current naive implementation, no compression or _encryption_)
 2. Export CFF into individual memory-mapped data segments
 3. Reassemble modified CFF files
 4. Technical note:
@@ -21,13 +21,22 @@ long the fuel injector is open.
 Generally, we are interested in software part, so we will focus on it.
 Siplified hardware sturcture for any onboard unit shold have CPU+FLASH+EEPROM in all their variations. 
 By Hardware it may be:
-* MCU + Flash memory + eeprom  = 3 separate controllers
-* MCU with internal (emulated) Flash + eeprom  = 2 separate controllers
-* MCU + Flash with internal (emulated) eeprom   = 2 separate controllers
+* MCU + Flash memory + eeprom  = 3 separate controllers group
+* MCU with internal (emulated) Flash + eeprom  = 2 separate controllers group
+* MCU + Flash with internal (emulated) eeprom   = 2 separate controllers group
 * standalone MCU.
----------------
+---------
 * Software
-
+Group of controllers contain microcode that we call **software**. 
+Software (SW) = MCU SW (Part1) + Flash SW (Part2) + Eeprom (Part3)
+I call it group because in most ecus P1+P2+P3 form an integral part of Software.
+Lets say we take dump from MCU(as is) that represent ECU N1 with SW version "1" to ECU N2 with SW version "2". It wont work.
+If we manipulate same way only with Flash(as is) - 50\50 % - ecu may be able to communicate via CAN - but wont start engine.
+From EDC16 generation immobilizer data may be sored in flash - as emulated EEprom
+Part3 Eeprom store long term data - VIN , injector codes , variant codings, etc.
+Different ecu types have its own structure (i wish we can arrange this data one day).
+For Example try to find VIN in Flash of CRD2, its encryptied, and only one way to find it out -change it using embedded functions and compare files.
+---------------
 *  Short guide to CS sectors
 
 *  Practical usage overview using CFF Tools
