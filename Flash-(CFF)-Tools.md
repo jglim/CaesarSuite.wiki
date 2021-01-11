@@ -58,7 +58,7 @@ For today editing CFF gaves us ability to modify Engine units SW in way we want,
 All we need for it is original or china MB mulitplexer or tested J2534 tool.<br>
 
 *  Practical usage overview using CFF Tools
-*  code examples & comparisons 
+*  code examples & comparisons <br>
 As example ill take CR4_NFZ, and one of most popular sw CFF.<br>
 ![](https://live.staticflickr.com/65535/50826509321_d518bd3127.jpg)
 Slice cff.<br>
