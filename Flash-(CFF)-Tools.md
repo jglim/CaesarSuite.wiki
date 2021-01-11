@@ -29,7 +29,7 @@ Group of controllers contain microcode that we call "software". <br>
 I call it group because in most ecus P1+P2+P3 form an integral part of Software.<br>
 Lets say we take dump from MCU(as is) that represent ECU N1 with SW version "1" to ECU N2 with SW version "2". It wont work.<br>
 If we manipulate same way only with Flash(as is) - 50\50 % - ecu may be able to communicate via CAN - but wont start engine.<br>
-From EDC16 generation immobilizer data may be sored in flash - as emulated EEprom.<br>
+From EDC16 generation immobilizer data may be stored in flash - as emulated EEprom.<br>
 Part3 Eeprom store long term data - VIN , injector codes , variant codings, etc.<br>
 Different ecu types have its own structure (i wish we can arrange this data one day).<br>
 For Example try to find VIN in Flash of CRD2, its encrypted, and only one way to find it out -change it using embedded functions and compare files.
@@ -46,11 +46,14 @@ CFF = flashware files. CFF is good solution for updating units SW, like we does 
  Daimler thinked ahead and understood that SW written by people and they can do mistakes aswell, CFF is a panacea to change software without changing hardware. <br>
 СFF doesnt include ALL data like ECU does. Bootloader keeps ECU alive during changing or updating SW with CFF.<br>
 
-
-
 *  Practical usage overview using CFF Tools
 *  code examples & comparisons 
 *  etc. that might be not last one
 
 *  Advantages
+
+*  Limitations
+Fixing CS in modified Engine ECU flash is part of another tools. <br>
+Fixing CS in modified flash of instrument cluster or EZS looks impossible due lack of tool that able to do that (for today, there must be a way!).<br>
+All this arent CaesarSuite limitations, its just not his part of job.
 
