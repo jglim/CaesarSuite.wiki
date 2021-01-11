@@ -27,8 +27,8 @@ By Hardware it may be:
 * standalone MCU.
 ---------
 * Software
-Group of controllers contain microcode that we call **software**. 
-Software (SW) = MCU SW (Part1) + Flash SW (Part2) + Eeprom (Part3)
+Group of controllers contain microcode that we call "software". 
+ Software (SW) = MCU SW (Part1) + Flash SW (Part2) + Eeprom (Part3)
 I call it group because in most ecus P1+P2+P3 form an integral part of Software.
 Lets say we take dump from MCU(as is) that represent ECU N1 with SW version "1" to ECU N2 with SW version "2". It wont work.
 If we manipulate same way only with Flash(as is) - 50\50 % - ecu may be able to communicate via CAN - but wont start engine.
