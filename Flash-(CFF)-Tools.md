@@ -1,0 +1,4 @@
+ - Explain limitations first (current naive implementation, no compression or encryption)
+ - Export CFF into individual memory-mapped data segments
+ - Reassemble modified CFF files
+ - Technical note: reassembly capability and limitations
