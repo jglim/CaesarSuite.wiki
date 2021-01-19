@@ -6,7 +6,7 @@ Where do we find the J2534 standardization?
 
 {|
 |-
-|[[https://user-images.githubusercontent.com/75754060/104685365-2c016100-56fb-11eb-825e-d2e962f4390e.png]] || J2534 plays part between the [[MS-OS|https://en.wikipedia.org/wiki/Microsoft_Windows]] and the [[OBD2-Port|https://en.wikipedia.org/wiki/On-board_diagnostics#OBD-II]].
+|[[https://user-images.githubusercontent.com/75754060/104685365-2c016100-56fb-11eb-825e-d2e962f4390e.png]] || J2534 plays part between the [[MS-OS|https://en.wikipedia.org/wiki/Microsoft_Windows]] and the [[OBD2-Port|https://github.com/jglim/CaesarSuite/wiki/Standards#obd2]].
 |}
 
 
@@ -15,7 +15,7 @@ Where do we find ODB2?
 {|
 |-
 | ...diagram in progress... || OBD2 is a diagnostic connection in cars since 1996 in the USA and 2001 in EU (EOBD).
-The pinout from this connection is define in J1962.
+The pinout from this connection is define in [[J1962|https://github.com/jglim/CaesarSuite/wiki/Standards#j1962]].
 |}
 
 ===J1962===
