@@ -8,3 +8,52 @@ Where do we find the J2534 standardization?
 |-
 |[[https://user-images.githubusercontent.com/75754060/104685365-2c016100-56fb-11eb-825e-d2e962f4390e.png]] || J2534 plays part between the [[MS-OS|https://en.wikipedia.org/wiki/Microsoft_Windows]] and the [[OBD2-Port|https://en.wikipedia.org/wiki/On-board_diagnostics#OBD-II]].
 |}
+
+
+==OBD2==
+Where do we find ODB2?
+{|
+|-
+| ...diagram in progress... || OBD2 is a diagnostic connection in cars since 1996 in the USA and 2001 in EU (EOBD).
+The pinout from this connection is define in J1962.
+|}
+
+===J1962===
+{|
+|-
+| ...diagram in progress... || {|
+!PIN!!Definition
+|-
+|1 || Reserved for manufacturer
+|-
+|2 || PWM+/VPWM (J1850)
+|-
+|3 || Reserved for manufacturer
+|-
+|4 || GND Ground Chassis
+|-
+|5 || GND Ground Signal
+|-
+|6 || CAN high (J2284)
+|-
+|7 || K-Line
+|-
+|8 || Reserved for manufacturer
+|-
+|9 || Reserved for manufacturer
+|-
+|10 || PWM- (J1850)
+|-
+|11 || Reserved for manufacturer
+|-
+|12 || Reserved for manufacturer
+|-
+|13 || Reserved for manufacturer
+|-
+|14 || CAN low (J2284)
+|-
+|15 || L-Line
+|-
+|16 || Power supply/ Battery Voltage
+|}
+|}
