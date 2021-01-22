@@ -6,10 +6,6 @@
  4.2. Reassembly limitations
 
 ***
-that may be long story .... so set up your beer and chips ))
-Would be updated on AIR , it is difficult to group all the information in the head , ill try..
-***
-Another way to sort it out
 
 *  Basic control unit structure. Should make things clear.
 
