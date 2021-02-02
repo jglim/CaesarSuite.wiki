@@ -1,19 +1,36 @@
 __TOC__
 
 ==Components==
+In this section you will find all about the [https://github.com/jglim/CaesarSuite CaeserSuite] moduls.
+
 ===Caesar===
+'''Please make note that there are current changes! Feel free to correct this article!'''
 {|
 |-
-| ||
+| ...image in coming || '''Main rules and library for cbf parsing''' <br> Caesar builds the roots for all other modules in [https://github.com/jglim/CaesarSuite CaeserSuite]. 
 |}
+
 ===Diogenes===
+
 {|
 |-
 |[[https://user-images.githubusercontent.com/75754060/106656633-38126d00-659b-11eb-8d4e-3af98afc60e4.png]] || '''[https://en.wikipedia.org/wiki/Free_and_open-source_software FOSS-]Main application''' <br> Diogenses is a C# written UI to work with in Caesar-lib parsed cbf files. It offers [https://github.com/jglim/CaesarSuite/wiki/Standards#j2534-passthru J2435] based VCI connection to communicate the cbf content with an selected ecu in car or on bench.
 |-
 |}
 
+===Trafo===
 
+{|
+|-
+| ...image in coming || '''Converting tool for cbf content''' <br> at time experimental
+|}
+
+===Unlock===
+
+{|
+|-
+| ...image in coming || '''Unlocking tool for security access''' <br> [https://github.com/jglim/UnlockECU UnlockECU] is a separately developed project wich's included in [https://github.com/jglim/CaesarSuite CaeserSuite].
+|}
 ==TODO==
 * Brief on Caesar/Diogenes/Trafo/UnlockECU
 * Caesar: guide on referencing the library, warning on changing APIs
